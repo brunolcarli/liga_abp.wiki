@@ -84,18 +84,3 @@ MariaDB [abp]> show tables;
 
 
 
-# Registro automático de membros
-
-Ao enviar uma mensagem automática no chat do servidor, um membro automaticamente será registrado na tabela `Member`:
-
-
-
-```sql
-
-MariaDB [abp]> select * from Member;
-Empty set (0.001 sec)
-
-MariaDB [abp]> 
-```
-
-
