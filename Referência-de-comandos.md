@@ -95,3 +95,69 @@ Ex:
 
 
 O princípio de tudo é a criação de uma liga
+
+
+![Captura de tela de 2024-09-10 15-47-37](https://github.com/user-attachments/assets/90e3ae3a-0ad1-49a6-bce4-738959f6ead5)
+
+
+
+No banco de dados:
+
+```sql
+MariaDB [abp]> SELECT * FROM Leagues;
++--------+--------+-------+--------------+
+| season | winner | games | participants |
++--------+--------+-------+--------------+
+| 2021   | NULL   |     0 |            0 |
++--------+--------+-------+--------------+
+1 row in set (0.000 sec)
+```
+
+
+# Registrar um Líder
+
+Líderes de ginásios devem ser registrados com o comando:
+
+```
+>>>mkleader @membro tipo season
+```
+
+Onde:
+    - `@membro` é a menção À um usuário discord;
+    - `tipo` é a tipagem de Pokémon utilizada pelo gym leader;
+    - `season` é o nome(ID) da liga
+
+![Captura de tela de 2024-09-10 15-50-07](https://github.com/user-attachments/assets/e00a11e9-3a4d-4914-b590-34b757df070f)
+
+
+# Consultar líderes
+
+Os lideres de ginásio podem ser consultados pelo comando
+
+```
+>>leaders
+```
+
+![Captura de tela de 2024-09-10 15-52-15](https://github.com/user-attachments/assets/cf0e8b23-5969-4e37-a7a8-eab54f407be5)
+
+# Inscrever um participante em uma liga
+
+Para inscrever um usuário em uma liga utiliza-se o comando:
+
+```
+>>join_league @membro season
+```
+
+Onde:
+    - `@membro` é a menção À um usuário discord;
+    - `season` é o nome(ID) da liga
+
+![Captura de tela de 2024-09-10 15-53-36](https://github.com/user-attachments/assets/f3fe9b8c-dc0b-4628-b1a1-52acf1827088)
+
+# Reporte de batalha
+
+Quando um participante da liga batalhar contra um líder fica a cargo **exclusivo e unicamente do Lider** realizar o registro do reporte da partida.
+
+O comando para registro pelo líder (que deve estar cadastrado) é
+
+```
