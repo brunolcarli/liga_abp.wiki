@@ -1,7 +1,7 @@
 
 # Registro automático de membros
 
-Ao enviar uma mensagem automática no chat do servidor, um membro automaticamente será registrado na tabela `Member`:
+Ao enviar uma mensagem automática no chat do servidor, um membro automaticamente será registrado na tabela `Member` e tabela `Trainer`:
 
 
 
@@ -40,12 +40,22 @@ INFO:bot.db_handler:Registered new member Luci:720467344182345739
 
 ```sql
 MariaDB [abp]> SELECT * FROM Member;
-+--------------------+--------------------+-------------+---------+
-| discord_id         | member_id          | username    | role    |
-+--------------------+--------------------+-------------+---------+
-| 269539802292944896 | 269539802292944896 | beelzebruno | trainer |
-| 720467344182345739 | 720467344182345739 | Luci        | trainer |
-+--------------------+--------------------+-------------+---------+
++---------------------+---------------------+-------------+-------+------+--------+--------+----------------+----------------------+-------------+
+| discord_id          | member_id           | username    | games | wins | losses | badges | current_league | leagues_participated | leagues_win |
++---------------------+---------------------+-------------+-------+------+--------+--------+----------------+----------------------+-------------+
+| 269539802292944896  | 269539802292944896  | beelzebruno |     0 |    0 |      0 | []     | NULL           | []                   |           0 |
+| 720467344182345739  | 720467344182345739  | Luci        |     0 |    0 |      0 | []     | NULL           | []                   |           0 |
++---------------------+---------------------+-------------+-------+------+--------+--------+----------------+----------------------+-------------+
+3 rows in set (0.001 sec)
+
+MariaDB [abp]> SELECT * FROM Member;
++---------------------+---------------------+-------------+---------+
+| discord_id          | member_id           | username    | role    |
++---------------------+---------------------+-------------+---------+
+| 269539802292944896  | 269539802292944896  | beelzebruno | trainer |
+| 720467344182345739  | 720467344182345739  | Luci        | trainer |
++---------------------+---------------------+-------------+---------+
+3 rows in set (0.000 sec
 ``` 
 
 -- 
