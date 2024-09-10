@@ -161,3 +161,95 @@ Quando um participante da liga batalhar contra um líder fica a cargo **exclusiv
 O comando para registro pelo líder (que deve estar cadastrado) é
 
 ```
+>>report @membro resultado
+```
+
+Onde:
+    - `@membro` é a menção À um usuário discord;
+    - `resultado` é o valor que indica se o líder venceu ou perdeu a batalha, podendo ser unicamento um entre os dois possíveis valores:
+        + `v`: o lider venceu;
+        + `f` o lider perdeu;
+
+No exemplo abaixo o lider beelzebruno perdeu a batalha para o treinador Luci
+
+![Captura de tela de 2024-09-10 16-52-28](https://github.com/user-attachments/assets/7a66b30a-95bd-4084-a627-cee0d28b25ee)
+
+
+# Dar insígnia
+
+O líder é o único quem pode executar este comando.
+
+```
+>>give @membro insignia
+```
+
+Onde:
+    - `@membro` é a menção À um usuário discord que venceu o combate;
+    - `insignia` é o mesmo nome (em inglês caixa baixa) do **tipo** do ginásio
+
+
+![Captura de tela de 2024-09-10 16-57-00](https://github.com/user-attachments/assets/cada95d2-2f6b-4acd-bd1b-4e3bb683d36f)
+
+
+# Card do treinador
+
+Para ver o cartão do treinador basta marcar o membro no comando a seguir:
+
+```
+>>Card @membro
+```
+
+![Captura de tela de 2024-09-10 16-58-09](https://github.com/user-attachments/assets/17043a7d-4a89-4386-816f-65a4b128c117)
+
+# Ranking
+
+O ranking lista o top8 jogadores da liga com base no número de vitórias
+
+```
+>>ranking
+```
+
+```
+>>top
+```
+
+
+![Captura de tela de 2024-09-10 17-00-57](https://github.com/user-attachments/assets/1b457284-478c-461d-9807-1de4cf13e4ca)
+
+# Liga Atual
+
+Para ver dados da liga atual usa-se o comando
+
+```
+>>current_league
+```
+
+![Captura de tela de 2024-09-10 17-03-16](https://github.com/user-attachments/assets/c1cb1f2d-018b-4b40-ace8-ea332f928fea)
+
+
+# Lista de ligas
+
+Para ver o histórico de ligas usa-se o comando
+
+```
+>>leagues
+```
+![Captura de tela de 2024-09-10 17-03-35](https://github.com/user-attachments/assets/d9f2ef7d-23a0-431b-bd65-3275547f89db)
+
+
+# Fechar uma liga / declarar campeão
+
+AO declarar um campeão a liga será encerrada, e vice versa.
+
+Apenas `admin` podem encerrar uma liga
+
+```
+ >>close_league @membro season
+```
+
+Onde:
+    - `@membro` é a mençãoao usuário vencedor da liga;
+    - `season` é o nome(ID) da liga
+
+![Captura de tela de 2024-09-10 17-07-17](https://github.com/user-attachments/assets/5d1eb1ca-d730-4575-8f91-0192049ad1b7)
+
